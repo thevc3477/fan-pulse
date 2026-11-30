@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fan Pulse | X Crowd Sentiment vs. Kalshi Market Odds</title>
-  <meta name="description" content="Independent tracker comparing 7-day X fan buzz and sentiment against live Kalshi prediction-market odds across Thanksgiving sports and culture events." />
+  <meta name="description" content="Independent tracker comparing a pinned 7-day X fan crowd snapshot against pre-kickoff Kalshi odds, with a Thanksgiving weekend final scoreboard and live futures markets." />
   <style>
     @font-face {
       font-family: 'Archivo';
@@ -221,6 +221,102 @@
       font-size: 11px;
       color: var(--dim);
       margin-top: 4px;
+    }
+
+
+    /* Final results scoreboard */
+    .results-lede {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 820px;
+      margin: -8px 0 18px;
+    }
+    .results-tally {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tally-chip {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-hi);
+      background: var(--surface);
+    }
+    .tally-chip.lime { color: var(--lime); border-color: rgba(200, 255, 46, 0.35); background: var(--lime-dim); }
+    .tally-chip.cyan { color: var(--cyan); border-color: rgba(56, 189, 248, 0.35); background: var(--cyan-dim); }
+    .tally-chip.coral { color: var(--coral); border-color: rgba(255, 107, 74, 0.35); background: var(--coral-dim); }
+    .results-board {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .res-head, .res-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1.2fr 1fr 1fr 1.15fr;
+      gap: 10px;
+      align-items: center;
+      padding: 12px 16px;
+    }
+    .res-head {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--dim);
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+    }
+    .res-row {
+      border-top: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.12s;
+    }
+    .res-row:hover { background: var(--surface-2); }
+    .res-game {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .res-score {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text);
+    }
+    .res-score a { color: var(--text); border-bottom: 1px dotted var(--border-hi); }
+    .res-score a:hover { color: var(--lime); }
+    .res-pick {
+      font-family: var(--font-mono);
+      font-size: 13px;
+    }
+    .res-pick .muted { color: var(--dim); font-size: 10px; display: block; margin-top: 2px; }
+    .who-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .who-pill.both { color: var(--lime); background: var(--lime-dim); }
+    .who-pill.fans { color: var(--cyan); background: var(--cyan-dim); }
+    .who-pill.kalshi { color: var(--lime); background: var(--lime-dim); }
+    .who-pill.neither { color: var(--coral); background: var(--coral-dim); }
+    .ev-final-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 0 0 12px;
+    }
+    .final-score-chip {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background: var(--surface-3);
+      border: 1px solid var(--border-hi);
     }
 
     /* Section Headings */
@@ -795,6 +891,7 @@
       .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .spotlight-grid, .playbook-grid, .cards-grid, .method-grid { grid-template-columns: 1fr; }
       .gap-row { grid-template-columns: 150px 1fr 105px; gap: 10px; }
+      .res-head, .res-row { grid-template-columns: 1.15fr 1fr 0.9fr 0.9fr 1fr; gap: 8px; }
     }
     @media (max-width: 600px) {
       .wrap { padding: 0 14px; }
@@ -803,6 +900,13 @@
       .gap-val { text-align: left; }
       .metrics-strip { grid-template-columns: 1fr 1fr; }
       .topbar-inner { padding: 10px 14px; }
+      .res-head { display: none; }
+      .res-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        padding: 14px 16px;
+      }
+      .res-col-kalshi, .res-col-who { display: block; }
     }
   </style>
 </head>
@@ -814,6 +918,7 @@
         <span class="brand-tag">INDEPENDENT PROJECT · NOT AFFILIATED WITH KALSHI</span>
       </div>
       <nav class="top-links">
+        <a class="pill-link" href="#results">Final Results</a>
         <a class="pill-link" href="#activations">Activations</a>
         <a class="pill-link" href="#methodology">Methodology</a>
         <a class="pill-link" href="https://www.linkedin.com/in/virginia-s-66202b189" target="_blank" rel="noopener">LinkedIn</a>
@@ -826,14 +931,26 @@
     <section class="hero">
       <div class="eyebrow">
         <span class="live-dot"></span>
-        LIVE · KALSHI ODDS VS. X FAN SENTIMENT
+        WEEKEND RESULTS IN · FUTURES STILL LIVE
       </div>
       <h1>WHERE THE <span class="hi-cyan">TIMELINE</span> DISAGREES WITH THE <span class="hi-lime">ORDERBOOK</span>.</h1>
       <p class="hero-sub">
-        Live comparison of 7-day X fan conversation and sentiment against real-money Kalshi prediction-market probabilities across 10 Thanksgiving Week sports and culture markets, built to pinpoint where partnership activations earn maximum attention.
+        Thanksgiving weekend is in the books. Seven games are graded on the pinned Nov 24 X crowd snapshot and each market's last pre-kickoff Kalshi price, so settled odds cannot rewrite the pick. Three futures markets stay open, with live Kalshi odds still refreshing, built to pinpoint where partnership activations earn maximum attention.
       </p>
       <div class="timestamp-bar" id="timestamps"></div>
       <div class="kpi-grid" id="kpi-grid"></div>
+    </section>
+
+    <section id="results">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">THANKSGIVING WEEKEND SCOREBOARD</div>
+          <h2>Final Results</h2>
+        </div>
+        <div class="results-tally" id="results-tally"></div>
+      </div>
+      <p class="results-lede" id="results-lede"></p>
+      <div class="results-board" id="results-board"></div>
     </section>
 
     <section id="divergences">
@@ -942,6 +1059,7 @@
           <h3>Honest Caveats &amp; Refresh Cadence</h3>
           <ul>
             <li><strong>Snapshot vs. Live Odds:</strong> Kalshi odds can be refreshed anytime via <code>scripts/refresh_kalshi.py</code> (and scheduled via GitHub Actions). X post counts and sentiment remain pinned to the timestamped Nov 24, 2026 4:57 PM CT snapshot so X API limits are respected and every cited post stays verifiable.</li>
+            <li><strong>Finished Game Grades:</strong> Once a game is final, the Kalshi pick is frozen at the last pre-kickoff mid-price captured by the scheduled refresh. Settled or in-game prices (including 50/50 or 0/100 closes) are not used for the grade. A favorite is the side above 50%. Final scores were confirmed against ESPN.</li>
             <li><strong>Known Limitations:</strong> Keyword/lexicon scoring on public English X posts captures directional buzz and narrative lean rather than full human sarcasm or private group chats; neutral/two-sided commentary is excluded from the directional denominator and reported transparently in <code>n</code>.</li>
             <li><strong>Contract Volume Note:</strong> Kalshi contract volumes reflect $1 notional payout contracts traded across the market.</li>
           </ul>
@@ -1015,34 +1133,78 @@
       setTimeout(() => el.classList.remove('highlight'), 1800);
     }
 
+    function whoClass(row) {
+      if (row.fans_right && row.kalshi_right) return 'both';
+      if (row.fans_right) return 'fans';
+      if (row.kalshi_right) return 'kalshi';
+      return 'neither';
+    }
+
     function renderHero() {
       document.getElementById('timestamps').innerHTML = `
-        <div class="ts-chip"><span>KALSHI ODDS AS OF:</span> ${escapeHtml(SNAPSHOT.kalshi_updated_ct)}</div>
+        <div class="ts-chip"><span>FINISHED GAMES:</span> Graded on last pre-kickoff Kalshi picks</div>
         <div class="ts-chip"><span>X CROWD SNAPSHOT:</span> ${escapeHtml(SNAPSHOT.x_snapshot_ct)} (${escapeHtml(SNAPSHOT.x_window_label)})</div>
+        <div class="ts-chip"><span>LIVE FUTURES KALSHI ODDS AS OF:</span> ${escapeHtml(SNAPSHOT.kalshi_updated_ct)}</div>
       `;
 
-      const top = SNAPSHOT.top_divergences[0];
+      const board = SNAPSHOT.scoreboard || {};
+      const fans = board.fans_correct;
+      const kalshi = board.kalshi_correct;
+      const n = board.games_final;
       document.getElementById('kpi-grid').innerHTML = `
         <div class="kpi">
-          <div class="kpi-label">Markets Tracked</div>
-          <div class="kpi-val lime">${SNAPSHOT.total_events}</div>
-          <div class="kpi-note">NFL · CFB · NBA · MVP · Heisman · Oscars</div>
+          <div class="kpi-label">Fans Called It</div>
+          <div class="kpi-val cyan">${fans} of ${n}</div>
+          <div class="kpi-note">Favored side vs. final score</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">7-Day X Posts Measured</div>
-          <div class="kpi-val cyan">${fmtNum(SNAPSHOT.total_x_posts_7d)}</div>
-          <div class="kpi-note">Non-retweet English volume</div>
+          <div class="kpi-label">Kalshi Called It</div>
+          <div class="kpi-val lime">${kalshi} of ${n}</div>
+          <div class="kpi-note">Pre-kickoff favorite vs. final score</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">Kalshi Contract Volume</div>
-          <div class="kpi-val">${fmtDollars(SNAPSHOT.total_kalshi_contracts)}</div>
-          <div class="kpi-note">$1 notional contracts across slate</div>
+          <div class="kpi-label">Biggest Game Split</div>
+          <div class="kpi-val coral">${Number(board.biggest_split_pp).toFixed(1)} pp</div>
+          <div class="kpi-note">${escapeHtml(board.biggest_split_title || '')}</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">Peak Divergence</div>
-          <div class="kpi-val coral">${top.abs_divergence_pp.toFixed(1)} pp</div>
-          <div class="kpi-note">${escapeHtml(top.title)}</div>
+          <div class="kpi-label">Futures Still Open</div>
+          <div class="kpi-val">${board.futures_open}</div>
+          <div class="kpi-note">NFL MVP · Heisman · Oscars Best Picture</div>
         </div>
+      `;
+    }
+
+    function renderScoreboard() {
+      const board = SNAPSHOT.scoreboard;
+      if (!board || !board.games || !board.games.length) {
+        const sec = document.getElementById('results');
+        if (sec) sec.style.display = 'none';
+        return;
+      }
+      document.getElementById('results-tally').innerHTML = `
+        <span class="tally-chip lime">Kalshi ${board.kalshi_correct} of ${board.games_final}</span>
+        <span class="tally-chip cyan">Fans ${board.fans_correct} of ${board.games_final}</span>
+        <span class="tally-chip coral">Biggest split: ${escapeHtml(board.biggest_split_title)} (${Number(board.biggest_split_pp).toFixed(1)} pp)</span>
+      `;
+      document.getElementById('results-lede').textContent = board.note;
+      document.getElementById('results-board').innerHTML = `
+        <div class="res-head">
+          <span>Game</span>
+          <span>Final score</span>
+          <span>Fans pick</span>
+          <span class="res-col-kalshi">Kalshi pick</span>
+          <span class="res-col-who">Who was right</span>
+        </div>
+        ${board.games.map(row => `
+          <div class="res-row" onclick="jumpToCard('${row.id}')">
+            <div class="res-game">${escapeHtml(row.title)}</div>
+            <div class="res-score"><a href="${escapeHtml(row.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(row.score_line)}</a></div>
+            <div class="res-pick">${escapeHtml(row.fans_favorite)} ${Number(row.fans_pick_pct).toFixed(1)}% <span class="muted">${row.fans_right ? 'Right' : 'Wrong'}</span></div>
+            <div class="res-pick res-col-kalshi">${escapeHtml(row.kalshi_favorite)} ${Number(row.kalshi_pick_pct).toFixed(1)}% <span class="muted">${row.kalshi_right ? 'Right' : 'Wrong'} · as of ${escapeHtml(row.kalshi_pick_ct)}</span></div>
+            <div class="res-col-who"><span class="who-pill ${whoClass(row)}">${escapeHtml(row.who_right)}</span></div>
+          </div>
+        `).join('')}
       `;
     }
 
@@ -1064,6 +1226,7 @@
                 <span class="spot-gap">${escapeHtml(ev.divergence_summary)}</span>
               </div>
               <h3 class="spot-title" style="margin-top:10px;">${escapeHtml(ev.title)}</h3>
+              ${ev.result ? `<div class="ev-sub" style="margin-top:6px;">Final: ${escapeHtml(ev.result.score_line)} · ${escapeHtml(ev.result.who_right)}</div>` : ''}
             </div>
             <div class="spot-split">
               <div>
@@ -1093,7 +1256,7 @@
           <div class="gap-row" onclick="jumpToCard('${ev.id}')">
             <div>
               <div class="gap-name">${escapeHtml(ev.title)}</div>
-              <div class="gap-sub">${escapeHtml(ev.side_a.short)} share: Kalshi ${kPct.toFixed(1)}% vs Crowd ${cPct.toFixed(1)}%</div>
+              <div class="gap-sub">${escapeHtml(ev.side_a.short)} share: Kalshi ${kPct.toFixed(1)}% vs Crowd ${cPct.toFixed(1)}%${ev.result ? ' · Final: ' + escapeHtml(ev.result.score_line) : ''}</div>
             </div>
             <div class="gap-track" title="Lime = Kalshi (${kPct}%), Cyan = X Crowd (${cPct}%)">
               <div class="gap-midline"></div>
@@ -1150,6 +1313,11 @@
               </div>
               <span class="badge ${badgeClass(ev.regime)}">${ev.abs_divergence_pp.toFixed(1)} pp · ${escapeHtml(ev.regime)}</span>
             </div>
+            ${ev.result ? `
+            <div class="ev-final-bar">
+              <span class="final-score-chip">FINAL · ${escapeHtml(ev.result.score_line)}</span>
+              <span class="who-pill ${whoClass(ev.result)}">${escapeHtml(ev.result.who_right)}</span>
+            </div>` : ''}
 
             <div class="bars-box">
               <div class="sides-hdr">
@@ -1159,7 +1327,7 @@
 
               <div>
                 <div class="bar-group-lbl">
-                  <span>KALSHI MARKET${escapeHtml(rawNote)}</span>
+                  <span>${ev.result ? 'KALSHI PRE-KICKOFF PICK (AS OF ' + escapeHtml(ev.result.kalshi_pick_ct).toUpperCase() + ')' : 'KALSHI MARKET'}${escapeHtml(rawNote)}</span>
                   <strong class="lime">${ev.side_a.kalshi_h2h_pct.toFixed(1)}% / ${ev.side_b.kalshi_h2h_pct.toFixed(1)}%</strong>
                 </div>
                 <div class="dual-bar">
@@ -1236,6 +1404,7 @@
     });
 
     renderHero();
+    renderScoreboard();
     renderSpotlight();
     renderGapBoard();
     renderCards();

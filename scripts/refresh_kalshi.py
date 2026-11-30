@@ -286,6 +286,159 @@ EVENTS_META = [
 ]
 
 
+
+# Finished Thanksgiving weekend games. Kalshi H2H percentages are the last
+# scheduled refresh captured before kickoff, not settled or in-game prices.
+# Final scores were confirmed against ESPN on Nov 29, 2026.
+FINAL_RESULTS = {
+    "KXNFLGAME-26NOV25GBLAR": {
+        "sort": 1,
+        "score_line": "Rams 26, Packers 13",
+        "score_a": 13,
+        "score_b": 26,
+        "winner_short": "LAR",
+        "winner_label": "Los Angeles Rams",
+        "kalshi_a_pct": 44.5,
+        "kalshi_b_pct": 55.5,
+        "kalshi_pick_ct": "Nov 25, 2026 at 03:06 PM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/nfl/game/_/gameId/401873079/packers-rams",
+    },
+    "KXNBAGAME-26NOV25MINOKC": {
+        "sort": 2,
+        "score_line": "Timberwolves 113, Thunder 106",
+        "score_a": 113,
+        "score_b": 106,
+        "winner_short": "MIN",
+        "winner_label": "Minnesota Timberwolves",
+        "kalshi_a_pct": 45.5,
+        "kalshi_b_pct": 54.5,
+        "kalshi_pick_ct": "Nov 25, 2026 at 03:06 PM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/nba/game/_/gameId/401909320/timberwolves-thunder",
+    },
+    "KXNFLGAME-26NOV26CHIDET": {
+        "sort": 3,
+        "score_line": "Bears 39, Lions 35",
+        "score_a": 39,
+        "score_b": 35,
+        "winner_short": "CHI",
+        "winner_label": "Chicago Bears",
+        "kalshi_a_pct": 52.5,
+        "kalshi_b_pct": 47.5,
+        "kalshi_pick_ct": "Nov 26, 2026 at 12:58 AM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions",
+    },
+    "KXNFLGAME-26NOV26PHIDAL": {
+        "sort": 4,
+        "score_line": "Eagles 39, Cowboys 38",
+        "score_a": 39,
+        "score_b": 38,
+        "winner_short": "PHI",
+        "winner_label": "Philadelphia Eagles",
+        "kalshi_a_pct": 20.5,
+        "kalshi_b_pct": 79.5,
+        "kalshi_pick_ct": "Nov 26, 2026 at 02:57 PM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys",
+    },
+    "KXNFLGAME-26NOV26KCBUF": {
+        "sort": 5,
+        "score_line": "Bills 13, Chiefs 10",
+        "score_a": 10,
+        "score_b": 13,
+        "winner_short": "BUF",
+        "winner_label": "Buffalo Bills",
+        "kalshi_a_pct": 39.5,
+        "kalshi_b_pct": 60.5,
+        "kalshi_pick_ct": "Nov 26, 2026 at 02:57 PM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/nfl/game/_/gameId/401873082/chiefs-bills",
+    },
+    "KXNCAAFGAME-26NOV27TEXTXAM": {
+        "sort": 6,
+        "score_line": "Texas 16, Texas A&M 6",
+        "score_a": 16,
+        "score_b": 6,
+        "winner_short": "TEX",
+        "winner_label": "Texas Longhorns",
+        "kalshi_a_pct": 80.5,
+        "kalshi_b_pct": 19.5,
+        "kalshi_pick_ct": "Nov 27, 2026 at 02:42 PM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+    },
+    "KXNCAAFGAME-26NOV28MICHOSU": {
+        "sort": 7,
+        "score_line": "Ohio State 45, Michigan 0",
+        "score_a": 0,
+        "score_b": 45,
+        "winner_short": "OSU",
+        "winner_label": "Ohio State Buckeyes",
+        "kalshi_a_pct": 22.3,
+        "kalshi_b_pct": 77.7,
+        "kalshi_pick_ct": "Nov 28, 2026 at 12:27 AM CT",
+        "source": "ESPN",
+        "source_url": "https://www.espn.com/college-football/game/_/gameId/401858540/michigan-ohio-state",
+    },
+}
+
+
+def favorite_short(short_a, short_b, pct_a, pct_b):
+    if pct_a > pct_b:
+        return short_a
+    if pct_b > pct_a:
+        return short_b
+    return None
+
+
+
+def build_scoreboard(events_out):
+    games = []
+    for e in events_out:
+        result = e.get("result")
+        if not result:
+            continue
+        games.append({
+            "id": e["id"],
+            "title": e["title"],
+            "score_line": result["score_line"],
+            "winner_short": result["winner_short"],
+            "fans_favorite": result["fans_favorite"],
+            "fans_pick_pct": result["fans_pick_pct"],
+            "fans_right": result["fans_right"],
+            "kalshi_favorite": result["kalshi_favorite"],
+            "kalshi_pick_pct": result["kalshi_pick_pct"],
+            "kalshi_right": result["kalshi_right"],
+            "kalshi_pick_ct": result["kalshi_pick_ct"],
+            "who_right": result["who_right"],
+            "source": result["source"],
+            "source_url": result["source_url"],
+            "abs_divergence_pp": e["abs_divergence_pp"],
+            "sort": result["sort"],
+        })
+    games.sort(key=lambda g: g["sort"])
+    fans_correct = sum(1 for g in games if g["fans_right"])
+    kalshi_correct = sum(1 for g in games if g["kalshi_right"])
+    biggest = max(games, key=lambda g: g["abs_divergence_pp"]) if games else None
+    return {
+        "games_final": len(games),
+        "fans_correct": fans_correct,
+        "kalshi_correct": kalshi_correct,
+        "biggest_split_title": biggest["title"] if biggest else "",
+        "biggest_split_pp": biggest["abs_divergence_pp"] if biggest else 0,
+        "futures_open": sum(1 for e in events_out if not e.get("result")),
+        "note": (
+            "Seven Thanksgiving weekend games, graded on the pinned Nov 24, 2026 at 4:57 PM CT "
+            "X crowd snapshot and each market's last pre-kickoff Kalshi price. Settled or in-game "
+            "prices are not used for the grade. Three futures markets remain open, with live Kalshi "
+            "odds still refreshing on the regular cadence. Final scores confirmed via ESPN."
+        ),
+        "games": games,
+    }
+
+
 def main():
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     now_ct = now_utc.astimezone(CT_TZ)
@@ -296,21 +449,40 @@ def main():
     events_out = []
     for meta in EVENTS_META:
         eid = meta["id"]
-        ev_api = fetch_kalshi_event(eid)
+        ev_api = {"markets": []}
+        try:
+            ev_api = fetch_kalshi_event(eid)
+        except Exception as exc:
+            if eid not in FINAL_RESULTS:
+                raise
+            print(f"warning: Kalshi fetch failed for settled {eid}: {exc}")
+
         mkts = ev_api.get("markets", [])
         by_sub = {m.get("yes_sub_title"): m for m in mkts}
 
         # Side A Kalshi mid
-        m_a = by_sub[meta["side_a"]["kalshi_sub"]]
-        raw_a = mid_price(m_a)
+        m_a = by_sub.get(meta["side_a"]["kalshi_sub"])
+        if m_a is None:
+            if eid not in FINAL_RESULTS:
+                raise KeyError(f"Missing Kalshi market {meta['side_a']['kalshi_sub']} for {eid}")
+            m_a = {}
+            raw_a = 0.0
+        else:
+            raw_a = mid_price(m_a)
 
         # Side B Kalshi mid (single market or sum of listed challengers)
         if "kalshi_sub_list" in meta["side_b"]:
             m_b_list = [by_sub[s] for s in meta["side_b"]["kalshi_sub_list"] if s in by_sub]
             raw_b = sum(mid_price(m) for m in m_b_list)
         else:
-            m_b = by_sub[meta["side_b"]["kalshi_sub"]]
-            raw_b = mid_price(m_b)
+            m_b = by_sub.get(meta["side_b"]["kalshi_sub"])
+            if m_b is None:
+                if eid not in FINAL_RESULTS:
+                    raise KeyError(f"Missing Kalshi market {meta['side_b']['kalshi_sub']} for {eid}")
+                m_b = {}
+                raw_b = 0.0
+            else:
+                raw_b = mid_price(m_b)
 
         denom_k = raw_a + raw_b
         kalshi_a_pct = round((raw_a / denom_k) * 100.0, 1) if denom_k > 0 else 50.0
@@ -365,6 +537,15 @@ def main():
             crowd_a_pct = buzz_a_pct
         crowd_b_pct = round(100.0 - crowd_a_pct, 1)
 
+        # For finished games, freeze the last pre-kickoff Kalshi pick so
+        # later refreshes cannot overwrite it with settled 50/50 or 0/100 prices.
+        settled = FINAL_RESULTS.get(eid)
+        live_kalshi_a_pct = kalshi_a_pct
+        live_kalshi_b_pct = kalshi_b_pct
+        if settled:
+            kalshi_a_pct = settled["kalshi_a_pct"]
+            kalshi_b_pct = settled["kalshi_b_pct"]
+
         div_pp = round(crowd_a_pct - kalshi_a_pct, 1)
         abs_div = round(abs(div_pp), 1)
         if abs_div >= 12.0:
@@ -388,12 +569,57 @@ def main():
                 if len(evidence) < 3 and item not in evidence:
                     evidence.append(item)
 
+        tag = meta["tag"]
+        subtitle = meta["subtitle"]
+        headline = meta["headline"]
+        result = None
+        if settled:
+            fans_fav = favorite_short(meta["side_a"]["short"], meta["side_b"]["short"], crowd_a_pct, crowd_b_pct)
+            kalshi_fav = favorite_short(meta["side_a"]["short"], meta["side_b"]["short"], kalshi_a_pct, kalshi_b_pct)
+            winner = settled["winner_short"]
+            fans_right = fans_fav == winner
+            kalshi_right = kalshi_fav == winner
+            fans_pct = crowd_a_pct if fans_fav == meta["side_a"]["short"] else crowd_b_pct
+            kalshi_pct = kalshi_a_pct if kalshi_fav == meta["side_a"]["short"] else kalshi_b_pct
+            who = (
+                "Both right" if fans_right and kalshi_right else
+                "Fans right, Kalshi wrong" if fans_right and not kalshi_right else
+                "Kalshi right, fans wrong" if kalshi_right and not fans_right else
+                "Both wrong"
+            )
+            tag = "FINAL · " + meta["tag"]
+            subtitle = meta["subtitle"] + " · Final: " + settled["score_line"]
+            headline = (
+                f"Final: {settled['score_line']}. "
+                f"Fans {fans_fav} {fans_pct:.1f}% {'right' if fans_right else 'wrong'}, "
+                f"Kalshi {kalshi_fav} {kalshi_pct:.1f}% {'right' if kalshi_right else 'wrong'}."
+            )
+            result = {
+                "status": "final",
+                "score_line": settled["score_line"],
+                "score_a": settled["score_a"],
+                "score_b": settled["score_b"],
+                "winner_short": winner,
+                "winner_label": settled["winner_label"],
+                "source": settled["source"],
+                "source_url": settled["source_url"],
+                "kalshi_pick_ct": settled["kalshi_pick_ct"],
+                "fans_favorite": fans_fav,
+                "kalshi_favorite": kalshi_fav,
+                "fans_pick_pct": fans_pct,
+                "kalshi_pick_pct": kalshi_pct,
+                "fans_right": fans_right,
+                "kalshi_right": kalshi_right,
+                "who_right": who,
+                "sort": settled["sort"],
+            }
+
         events_out.append({
             "id": eid,
             "category": meta["category"],
-            "tag": meta["tag"],
+            "tag": tag,
             "title": meta["title"],
-            "subtitle": meta["subtitle"],
+            "subtitle": subtitle,
             "kalshi_url": f"https://kalshi.com/events/{eid}",
             "side_a": {
                 "label": meta["side_a"]["label"],
@@ -437,10 +663,14 @@ def main():
                 if div_pp < 0
                 else "0.0 pp exact match"
             ),
-            "headline": meta["headline"],
+            "headline": headline,
             "story_bullets": meta["story_bullets"],
             "activation_angle": meta["activation_angle"],
             "evidence_posts": evidence,
+            "result": result,
+            "kalshi_price_mode": "pre_kickoff" if settled else "live",
+            "kalshi_live_h2h_pct_a": live_kalshi_a_pct,
+            "kalshi_live_h2h_pct_b": live_kalshi_b_pct,
         })
 
     # Sort copy of top divergences for summary stats
@@ -464,6 +694,7 @@ def main():
             }
             for e in ranked_div[:3]
         ],
+        "scoreboard": build_scoreboard(events_out),
         "events": events_out,
     }
 
@@ -489,6 +720,18 @@ def main():
             out_p.write_text(tpl, encoding="utf-8")
 
     # Print diagnostic summary
+    board = snapshot["scoreboard"]
+    print(
+        f"SCOREBOARD  Fans {board['fans_correct']} of {board['games_final']}  |  "
+        f"Kalshi {board['kalshi_correct']} of {board['games_final']}  |  "
+        f"Biggest split: {board['biggest_split_title']} ({board['biggest_split_pp']} pp)"
+    )
+    for row in board["games"]:
+        print(
+            f"  {row['title']:28} {row['score_line']:32}  "
+            f"Fans {row['fans_favorite']} {row['fans_pick_pct']}% {'right' if row['fans_right'] else 'wrong'}  |  "
+            f"Kalshi {row['kalshi_favorite']} {row['kalshi_pick_pct']}% {'right' if row['kalshi_right'] else 'wrong'}"
+        )
     for e in ranked_div:
         print(
             f"{e['abs_divergence_pp']:5.1f} pp | {e['regime']:15} | {e['title']:24} | "
