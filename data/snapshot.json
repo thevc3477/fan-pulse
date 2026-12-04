@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 03, 2026 at 12:19 AM CT",
-  "kalshi_updated_iso": "2026-12-03T00:19:54.729126-06:00",
+  "kalshi_updated_ct": "Dec 04, 2026 at 01:32 AM CT",
+  "kalshi_updated_iso": "2026-12-04T01:32:37.401499-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 475194991,
+  "total_kalshi_contracts": 476250651,
   "top_divergences": [
     {
       "id": "KXHEISMAN-27",
@@ -1020,14 +1020,14 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 23.0,
-        "kalshi_h2h_pct": 31.7,
+        "kalshi_raw_cents": 26.5,
+        "kalshi_h2h_pct": 36.8,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 43.2,
-        "kalshi_vol_share_pct": 50.8,
+        "kalshi_vol_share_pct": 51.2,
         "daily_series": [
           23,
           412,
@@ -1042,14 +1042,14 @@
       "side_b": {
         "label": "Joe Burrow",
         "short": "BURROW",
-        "kalshi_raw_cents": 49.5,
-        "kalshi_h2h_pct": 68.3,
+        "kalshi_raw_cents": 45.5,
+        "kalshi_h2h_pct": 63.2,
         "x_posts_7d": 10881,
         "x_buzz_pct": 57.9,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 56.8,
-        "kalshi_vol_share_pct": 49.2,
+        "kalshi_vol_share_pct": 48.8,
         "daily_series": [
           48,
           1032,
@@ -1062,15 +1062,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 55544721,
-      "vol_24h_contracts": 352034,
+      "total_contracts": 55898682,
+      "vol_24h_contracts": 351447,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
-      "divergence_pp": 11.5,
-      "abs_divergence_pp": 11.5,
+      "divergence_pp": 6.4,
+      "abs_divergence_pp": 6.4,
       "regime": "MODERATE SPLIT",
-      "divergence_summary": "Crowd +11.5 pp on PURDY",
+      "divergence_summary": "Crowd +6.4 pp on PURDY",
       "headline": "Purdy just overtook Burrow on Kalshi (39.5c vs 36.5c; 52.0% H2H) after Burrow's MNF loss, yet X volume (57.9% Burrow) and MVP debate threads still lean heavily toward Burrow.",
       "story_bullets": [
         "KalshiSports broke the flip on Nov 24 at 9:31 AM CT (135k+ views): Purdy surged ahead after 49ers hit 9-1 and Cincinnati fell 22-20 to Washington.",
@@ -1109,8 +1109,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 31.7,
-      "kalshi_live_h2h_pct_b": 68.3
+      "kalshi_live_h2h_pct_a": 36.8,
+      "kalshi_live_h2h_pct_b": 63.2
     },
     {
       "id": "KXHEISMAN-27",
@@ -1164,8 +1164,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 52687046,
-      "vol_24h_contracts": 161353,
+      "total_contracts": 52790337,
+      "vol_24h_contracts": 102345,
       "x_total_7d": 1500,
       "sample_posts_n": 10,
       "sample_directional_n": 9,
@@ -1224,14 +1224,14 @@
       "side_a": {
         "label": "The Odyssey",
         "short": "ODYSSEY",
-        "kalshi_raw_cents": 43.5,
-        "kalshi_h2h_pct": 54.0,
+        "kalshi_raw_cents": 44.5,
+        "kalshi_h2h_pct": 51.4,
         "x_posts_7d": 2396,
         "x_buzz_pct": 72.0,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 71.4,
         "x_crowd_pct": 71.7,
-        "kalshi_vol_share_pct": 46.0,
+        "kalshi_vol_share_pct": 44.6,
         "daily_series": [
           25,
           459,
@@ -1246,14 +1246,14 @@
       "side_b": {
         "label": "YCSE & Dune 3",
         "short": "FIELD",
-        "kalshi_raw_cents": 37.0,
-        "kalshi_h2h_pct": 46.0,
+        "kalshi_raw_cents": 42.0,
+        "kalshi_h2h_pct": 48.6,
         "x_posts_7d": 934,
         "x_buzz_pct": 28.0,
         "x_sentiment_votes": 2,
         "x_sentiment_pct": 28.6,
         "x_crowd_pct": 28.3,
-        "kalshi_vol_share_pct": 54.0,
+        "kalshi_vol_share_pct": 55.4,
         "daily_series": [
           10,
           149,
@@ -1266,15 +1266,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 15177139,
-      "vol_24h_contracts": 309822,
+      "total_contracts": 15775547,
+      "vol_24h_contracts": 548262,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
-      "divergence_pp": 17.7,
-      "abs_divergence_pp": 17.7,
+      "divergence_pp": 20.3,
+      "abs_divergence_pp": 20.3,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +17.7 pp on ODYSSEY",
+      "divergence_summary": "Crowd +20.3 pp on ODYSSEY",
       "headline": "Christopher Nolan's The Odyssey leads both Kalshi (52.5c; 61.4% H2H) and Film Twitter buzz (71.9% vs. Dune/YCSE), while Nathan Fielder's You Can See Everything is surging on Nov 24.",
       "story_bullets": [
         "Market and Film Twitter agree on the frontrunner: Nolan's The Odyssey sits around 53% on Kalshi and tops critics' early Oscar ballots.",
@@ -1313,8 +1313,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 54.0,
-      "kalshi_live_h2h_pct_b": 46.0
+      "kalshi_live_h2h_pct_a": 51.4,
+      "kalshi_live_h2h_pct_b": 48.6
     }
   ]
 }
