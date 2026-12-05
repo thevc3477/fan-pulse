@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 05, 2026 at 12:11 AM CT",
-  "kalshi_updated_iso": "2026-12-05T00:11:31.204658-06:00",
+  "kalshi_updated_ct": "Dec 05, 2026 at 01:54 PM CT",
+  "kalshi_updated_iso": "2026-12-05T13:54:31.879462-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 478191000,
+  "total_kalshi_contracts": 478917343,
   "top_divergences": [
     {
       "id": "KXNCAAFGAME-26NOV28MICHOSU",
@@ -1020,8 +1020,8 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 27.0,
-        "kalshi_h2h_pct": 37.8,
+        "kalshi_raw_cents": 28.5,
+        "kalshi_h2h_pct": 39.3,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
@@ -1042,8 +1042,8 @@
       "side_b": {
         "label": "Joe Burrow",
         "short": "BURROW",
-        "kalshi_raw_cents": 44.5,
-        "kalshi_h2h_pct": 62.2,
+        "kalshi_raw_cents": 44.0,
+        "kalshi_h2h_pct": 60.7,
         "x_posts_7d": 10881,
         "x_buzz_pct": 57.9,
         "x_sentiment_votes": 5,
@@ -1062,15 +1062,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 56329417,
-      "vol_24h_contracts": 437580,
+      "total_contracts": 56426157,
+      "vol_24h_contracts": 422364,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
-      "divergence_pp": 5.4,
-      "abs_divergence_pp": 5.4,
-      "regime": "MODERATE SPLIT",
-      "divergence_summary": "Crowd +5.4 pp on PURDY",
+      "divergence_pp": 3.9,
+      "abs_divergence_pp": 3.9,
+      "regime": "CONSENSUS",
+      "divergence_summary": "Crowd +3.9 pp on PURDY",
       "headline": "Purdy just overtook Burrow on Kalshi (39.5c vs 36.5c; 52.0% H2H) after Burrow's MNF loss, yet X volume (57.9% Burrow) and MVP debate threads still lean heavily toward Burrow.",
       "story_bullets": [
         "KalshiSports broke the flip on Nov 24 at 9:31 AM CT (135k+ views): Purdy surged ahead after 49ers hit 9-1 and Cincinnati fell 22-20 to Washington.",
@@ -1109,8 +1109,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 37.8,
-      "kalshi_live_h2h_pct_b": 62.2
+      "kalshi_live_h2h_pct_a": 39.3,
+      "kalshi_live_h2h_pct_b": 60.7
     },
     {
       "id": "KXHEISMAN-27",
@@ -1129,7 +1129,7 @@
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 58.5,
-        "kalshi_vol_share_pct": 40.0,
+        "kalshi_vol_share_pct": 39.2,
         "daily_series": [
           3,
           44,
@@ -1151,7 +1151,7 @@
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 41.5,
-        "kalshi_vol_share_pct": 60.0,
+        "kalshi_vol_share_pct": 60.8,
         "daily_series": [
           1,
           28,
@@ -1164,8 +1164,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 53882891,
-      "vol_24h_contracts": 1099751,
+      "total_contracts": 54438941,
+      "vol_24h_contracts": 1480546,
       "x_total_7d": 1500,
       "sample_posts_n": 10,
       "sample_directional_n": 9,
@@ -1266,8 +1266,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 16192607,
-      "vol_24h_contracts": 431412,
+      "total_contracts": 16266160,
+      "vol_24h_contracts": 377011,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
