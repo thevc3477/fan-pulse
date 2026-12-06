@@ -1,12 +1,28 @@
 {
-  "kalshi_updated_ct": "Dec 06, 2026 at 09:25 AM CT",
-  "kalshi_updated_iso": "2026-12-06T09:25:22.268405-06:00",
+  "kalshi_updated_ct": "Dec 06, 2026 at 05:56 PM CT",
+  "kalshi_updated_iso": "2026-12-06T17:56:54.622364-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 479948017,
+  "total_kalshi_contracts": 481099608,
   "top_divergences": [
+    {
+      "id": "KXHEISMAN-27",
+      "title": "2026 Heisman Trophy",
+      "abs_divergence_pp": 36.5,
+      "divergence_summary": "Crowd +36.5 pp on FIELD",
+      "kalshi_label": "SMITH 95.0%",
+      "crowd_label": "SMITH 58.5%"
+    },
+    {
+      "id": "KXNFLMVP-27",
+      "title": "2026 NFL MVP Race",
+      "abs_divergence_pp": 34.8,
+      "divergence_summary": "Crowd +34.8 pp on BURROW",
+      "kalshi_label": "PURDY 78.0%",
+      "crowd_label": "PURDY 43.2%"
+    },
     {
       "id": "KXNCAAFGAME-26NOV28MICHOSU",
       "title": "Michigan at Ohio State",
@@ -14,22 +30,6 @@
       "divergence_summary": "Crowd +34.3 pp on MICH",
       "kalshi_label": "MICH 22.3%",
       "crowd_label": "MICH 56.6%"
-    },
-    {
-      "id": "KXHEISMAN-27",
-      "title": "2026 Heisman Trophy",
-      "abs_divergence_pp": 32.0,
-      "divergence_summary": "Crowd +32.0 pp on FIELD",
-      "kalshi_label": "SMITH 90.5%",
-      "crowd_label": "SMITH 58.5%"
-    },
-    {
-      "id": "KXNFLGAME-26NOV26PHIDAL",
-      "title": "Eagles at Cowboys",
-      "abs_divergence_pp": 20.9,
-      "divergence_summary": "Crowd +20.9 pp on PHI",
-      "kalshi_label": "PHI 20.5%",
-      "crowd_label": "PHI 41.4%"
     }
   ],
   "scoreboard": {
@@ -1020,14 +1020,14 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 35.5,
-        "kalshi_h2h_pct": 46.1,
+        "kalshi_raw_cents": 65.5,
+        "kalshi_h2h_pct": 78.0,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 43.2,
-        "kalshi_vol_share_pct": 51.7,
+        "kalshi_vol_share_pct": 51.8,
         "daily_series": [
           23,
           412,
@@ -1042,14 +1042,14 @@
       "side_b": {
         "label": "Joe Burrow",
         "short": "BURROW",
-        "kalshi_raw_cents": 41.5,
-        "kalshi_h2h_pct": 53.9,
+        "kalshi_raw_cents": 18.5,
+        "kalshi_h2h_pct": 22.0,
         "x_posts_7d": 10881,
         "x_buzz_pct": 57.9,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 56.8,
-        "kalshi_vol_share_pct": 48.3,
+        "kalshi_vol_share_pct": 48.2,
         "daily_series": [
           48,
           1032,
@@ -1062,15 +1062,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 56927988,
-      "vol_24h_contracts": 547262,
+      "total_contracts": 57777893,
+      "vol_24h_contracts": 1247541,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
-      "divergence_pp": -2.9,
-      "abs_divergence_pp": 2.9,
-      "regime": "CONSENSUS",
-      "divergence_summary": "Crowd +2.9 pp on BURROW",
+      "divergence_pp": -34.8,
+      "abs_divergence_pp": 34.8,
+      "regime": "HIGH DIVERGENCE",
+      "divergence_summary": "Crowd +34.8 pp on BURROW",
       "headline": "Purdy just overtook Burrow on Kalshi (39.5c vs 36.5c; 52.0% H2H) after Burrow's MNF loss, yet X volume (57.9% Burrow) and MVP debate threads still lean heavily toward Burrow.",
       "story_bullets": [
         "KalshiSports broke the flip on Nov 24 at 9:31 AM CT (135k+ views): Purdy surged ahead after 49ers hit 9-1 and Cincinnati fell 22-20 to Washington.",
@@ -1109,8 +1109,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 46.1,
-      "kalshi_live_h2h_pct_b": 53.9
+      "kalshi_live_h2h_pct_a": 78.0,
+      "kalshi_live_h2h_pct_b": 22.0
     },
     {
       "id": "KXHEISMAN-27",
@@ -1122,14 +1122,14 @@
       "side_a": {
         "label": "Jeremiah Smith",
         "short": "SMITH",
-        "kalshi_raw_cents": 91.0,
-        "kalshi_h2h_pct": 90.5,
+        "kalshi_raw_cents": 94.5,
+        "kalshi_h2h_pct": 95.0,
         "x_posts_7d": 1089,
         "x_buzz_pct": 72.6,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 58.5,
-        "kalshi_vol_share_pct": 39.0,
+        "kalshi_vol_share_pct": 39.1,
         "daily_series": [
           3,
           44,
@@ -1144,14 +1144,14 @@
       "side_b": {
         "label": "Dampier & Mensah",
         "short": "FIELD",
-        "kalshi_raw_cents": 9.5,
-        "kalshi_h2h_pct": 9.5,
+        "kalshi_raw_cents": 5.0,
+        "kalshi_h2h_pct": 5.0,
         "x_posts_7d": 411,
         "x_buzz_pct": 27.4,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 41.5,
-        "kalshi_vol_share_pct": 61.0,
+        "kalshi_vol_share_pct": 60.9,
         "daily_series": [
           1,
           28,
@@ -1164,15 +1164,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 54831714,
-      "vol_24h_contracts": 810692,
+      "total_contracts": 55001132,
+      "vol_24h_contracts": 429647,
       "x_total_7d": 1500,
       "sample_posts_n": 10,
       "sample_directional_n": 9,
-      "divergence_pp": -32.0,
-      "abs_divergence_pp": 32.0,
+      "divergence_pp": -36.5,
+      "abs_divergence_pp": 36.5,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +32.0 pp on FIELD",
+      "divergence_summary": "Crowd +36.5 pp on FIELD",
       "headline": "Strong consensus on Ohio State WR Jeremiah Smith (79.5c on Kalshi; 80.7% H2H vs top 2 QBs), though undefeated Utah QB Devon Dampier draws vocal underdog support.",
       "story_bullets": [
         "Jeremiah Smith commands 72.6% of top-contender X volume (1,089 posts) and holds ~80% implied odds on Kalshi ($49.8M total market volume).",
@@ -1211,8 +1211,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 90.5,
-      "kalshi_live_h2h_pct_b": 9.5
+      "kalshi_live_h2h_pct_a": 95.0,
+      "kalshi_live_h2h_pct_b": 5.0
     },
     {
       "id": "KXOSCARPIC-27",
@@ -1231,7 +1231,7 @@
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 71.4,
         "x_crowd_pct": 71.7,
-        "kalshi_vol_share_pct": 43.6,
+        "kalshi_vol_share_pct": 43.4,
         "daily_series": [
           25,
           459,
@@ -1253,7 +1253,7 @@
         "x_sentiment_votes": 2,
         "x_sentiment_pct": 28.6,
         "x_crowd_pct": 28.3,
-        "kalshi_vol_share_pct": 56.4,
+        "kalshi_vol_share_pct": 56.6,
         "daily_series": [
           10,
           149,
@@ -1266,8 +1266,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 16402230,
-      "vol_24h_contracts": 163438,
+      "total_contracts": 16534498,
+      "vol_24h_contracts": 239044,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
