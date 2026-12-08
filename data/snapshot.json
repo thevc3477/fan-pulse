@@ -1,27 +1,27 @@
 {
-  "kalshi_updated_ct": "Dec 07, 2026 at 01:09 AM CT",
-  "kalshi_updated_iso": "2026-12-07T01:09:59.935183-06:00",
+  "kalshi_updated_ct": "Dec 07, 2026 at 07:19 PM CT",
+  "kalshi_updated_iso": "2026-12-07T19:19:58.350369-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 481472755,
+  "total_kalshi_contracts": 482871679,
   "top_divergences": [
-    {
-      "id": "KXHEISMAN-27",
-      "title": "2026 Heisman Trophy",
-      "abs_divergence_pp": 36.5,
-      "divergence_summary": "Crowd +36.5 pp on FIELD",
-      "kalshi_label": "SMITH 95.0%",
-      "crowd_label": "SMITH 58.5%"
-    },
     {
       "id": "KXNFLMVP-27",
       "title": "2026 NFL MVP Race",
-      "abs_divergence_pp": 35.2,
-      "divergence_summary": "Crowd +35.2 pp on BURROW",
-      "kalshi_label": "PURDY 78.4%",
+      "abs_divergence_pp": 35.6,
+      "divergence_summary": "Crowd +35.6 pp on BURROW",
+      "kalshi_label": "PURDY 78.8%",
       "crowd_label": "PURDY 43.2%"
+    },
+    {
+      "id": "KXHEISMAN-27",
+      "title": "2026 Heisman Trophy",
+      "abs_divergence_pp": 35.5,
+      "divergence_summary": "Crowd +35.5 pp on FIELD",
+      "kalshi_label": "SMITH 94.0%",
+      "crowd_label": "SMITH 58.5%"
     },
     {
       "id": "KXNCAAFGAME-26NOV28MICHOSU",
@@ -1020,14 +1020,14 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 63.5,
-        "kalshi_h2h_pct": 78.4,
+        "kalshi_raw_cents": 65.0,
+        "kalshi_h2h_pct": 78.8,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 43.2,
-        "kalshi_vol_share_pct": 51.9,
+        "kalshi_vol_share_pct": 52.1,
         "daily_series": [
           23,
           412,
@@ -1043,13 +1043,13 @@
         "label": "Joe Burrow",
         "short": "BURROW",
         "kalshi_raw_cents": 17.5,
-        "kalshi_h2h_pct": 21.6,
+        "kalshi_h2h_pct": 21.2,
         "x_posts_7d": 10881,
         "x_buzz_pct": 57.9,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 56.8,
-        "kalshi_vol_share_pct": 48.1,
+        "kalshi_vol_share_pct": 47.9,
         "daily_series": [
           48,
           1032,
@@ -1062,15 +1062,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 57985626,
-      "vol_24h_contracts": 1085715,
+      "total_contracts": 58369185,
+      "vol_24h_contracts": 536504,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
-      "divergence_pp": -35.2,
-      "abs_divergence_pp": 35.2,
+      "divergence_pp": -35.6,
+      "abs_divergence_pp": 35.6,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +35.2 pp on BURROW",
+      "divergence_summary": "Crowd +35.6 pp on BURROW",
       "headline": "Purdy just overtook Burrow on Kalshi (39.5c vs 36.5c; 52.0% H2H) after Burrow's MNF loss, yet X volume (57.9% Burrow) and MVP debate threads still lean heavily toward Burrow.",
       "story_bullets": [
         "KalshiSports broke the flip on Nov 24 at 9:31 AM CT (135k+ views): Purdy surged ahead after 49ers hit 9-1 and Cincinnati fell 22-20 to Washington.",
@@ -1109,8 +1109,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 78.4,
-      "kalshi_live_h2h_pct_b": 21.6
+      "kalshi_live_h2h_pct_a": 78.8,
+      "kalshi_live_h2h_pct_b": 21.2
     },
     {
       "id": "KXHEISMAN-27",
@@ -1123,13 +1123,13 @@
         "label": "Jeremiah Smith",
         "short": "SMITH",
         "kalshi_raw_cents": 94.5,
-        "kalshi_h2h_pct": 95.0,
+        "kalshi_h2h_pct": 94.0,
         "x_posts_7d": 1089,
         "x_buzz_pct": 72.6,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 58.5,
-        "kalshi_vol_share_pct": 39.1,
+        "kalshi_vol_share_pct": 38.4,
         "daily_series": [
           3,
           44,
@@ -1144,14 +1144,14 @@
       "side_b": {
         "label": "Dampier & Mensah",
         "short": "FIELD",
-        "kalshi_raw_cents": 5.0,
-        "kalshi_h2h_pct": 5.0,
+        "kalshi_raw_cents": 6.0,
+        "kalshi_h2h_pct": 6.0,
         "x_posts_7d": 411,
         "x_buzz_pct": 27.4,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 41.5,
-        "kalshi_vol_share_pct": 60.9,
+        "kalshi_vol_share_pct": 61.6,
         "daily_series": [
           1,
           28,
@@ -1164,15 +1164,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 55100925,
-      "vol_24h_contracts": 325903,
+      "total_contracts": 55600546,
+      "vol_24h_contracts": 425888,
       "x_total_7d": 1500,
       "sample_posts_n": 10,
       "sample_directional_n": 9,
-      "divergence_pp": -36.5,
-      "abs_divergence_pp": 36.5,
+      "divergence_pp": -35.5,
+      "abs_divergence_pp": 35.5,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +36.5 pp on FIELD",
+      "divergence_summary": "Crowd +35.5 pp on FIELD",
       "headline": "Strong consensus on Ohio State WR Jeremiah Smith (79.5c on Kalshi; 80.7% H2H vs top 2 QBs), though undefeated Utah QB Devon Dampier draws vocal underdog support.",
       "story_bullets": [
         "Jeremiah Smith commands 72.6% of top-contender X volume (1,089 posts) and holds ~80% implied odds on Kalshi ($49.8M total market volume).",
@@ -1211,8 +1211,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 95.0,
-      "kalshi_live_h2h_pct_b": 5.0
+      "kalshi_live_h2h_pct_a": 94.0,
+      "kalshi_live_h2h_pct_b": 6.0
     },
     {
       "id": "KXOSCARPIC-27",
@@ -1224,8 +1224,8 @@
       "side_a": {
         "label": "The Odyssey",
         "short": "ODYSSEY",
-        "kalshi_raw_cents": 47.5,
-        "kalshi_h2h_pct": 56.9,
+        "kalshi_raw_cents": 43.5,
+        "kalshi_h2h_pct": 53.4,
         "x_posts_7d": 2396,
         "x_buzz_pct": 72.0,
         "x_sentiment_votes": 5,
@@ -1246,8 +1246,8 @@
       "side_b": {
         "label": "YCSE & Dune 3",
         "short": "FIELD",
-        "kalshi_raw_cents": 36.0,
-        "kalshi_h2h_pct": 43.1,
+        "kalshi_raw_cents": 38.0,
+        "kalshi_h2h_pct": 46.6,
         "x_posts_7d": 934,
         "x_buzz_pct": 28.0,
         "x_sentiment_votes": 2,
@@ -1266,15 +1266,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 16600119,
-      "vol_24h_contracts": 216472,
+      "total_contracts": 17115863,
+      "vol_24h_contracts": 573599,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
-      "divergence_pp": 14.8,
-      "abs_divergence_pp": 14.8,
+      "divergence_pp": 18.3,
+      "abs_divergence_pp": 18.3,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +14.8 pp on ODYSSEY",
+      "divergence_summary": "Crowd +18.3 pp on ODYSSEY",
       "headline": "Christopher Nolan's The Odyssey leads both Kalshi (52.5c; 61.4% H2H) and Film Twitter buzz (71.9% vs. Dune/YCSE), while Nathan Fielder's You Can See Everything is surging on Nov 24.",
       "story_bullets": [
         "Market and Film Twitter agree on the frontrunner: Nolan's The Odyssey sits around 53% on Kalshi and tops critics' early Oscar ballots.",
@@ -1313,8 +1313,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 56.9,
-      "kalshi_live_h2h_pct_b": 43.1
+      "kalshi_live_h2h_pct_a": 53.4,
+      "kalshi_live_h2h_pct_b": 46.6
     }
   ]
 }
