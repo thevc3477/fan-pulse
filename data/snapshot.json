@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 15, 2026 at 07:56 PM CT",
-  "kalshi_updated_iso": "2026-12-15T19:56:11.219949-06:00",
+  "kalshi_updated_ct": "Dec 16, 2026 at 10:43 AM CT",
+  "kalshi_updated_iso": "2026-12-16T10:43:59.400834-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 493415494,
+  "total_kalshi_contracts": 493654686,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
@@ -24,12 +24,12 @@
       "crowd_label": "MICH 56.6%"
     },
     {
-      "id": "KXOSCARPIC-27",
-      "title": "Oscars Best Picture",
-      "abs_divergence_pp": 27.3,
-      "divergence_summary": "Crowd +27.3 pp on ODYSSEY",
-      "kalshi_label": "ODYSSEY 44.4%",
-      "crowd_label": "ODYSSEY 71.7%"
+      "id": "KXHEISMAN-27",
+      "title": "2026 Heisman Trophy",
+      "abs_divergence_pp": 25.2,
+      "divergence_summary": "Crowd +25.2 pp on SMITH",
+      "kalshi_label": "SMITH 33.3%",
+      "crowd_label": "SMITH 58.5%"
     }
   ],
   "scoreboard": {
@@ -1062,8 +1062,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 61906040,
-      "vol_24h_contracts": 286878,
+      "total_contracts": 61964424,
+      "vol_24h_contracts": 219207,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
@@ -1224,14 +1224,14 @@
       "side_a": {
         "label": "The Odyssey",
         "short": "ODYSSEY",
-        "kalshi_raw_cents": 37.5,
-        "kalshi_h2h_pct": 44.4,
+        "kalshi_raw_cents": 42.5,
+        "kalshi_h2h_pct": 48.6,
         "x_posts_7d": 2396,
         "x_buzz_pct": 72.0,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 71.4,
         "x_crowd_pct": 71.7,
-        "kalshi_vol_share_pct": 41.8,
+        "kalshi_vol_share_pct": 41.7,
         "daily_series": [
           25,
           459,
@@ -1246,14 +1246,14 @@
       "side_b": {
         "label": "YCSE & Dune 3",
         "short": "FIELD",
-        "kalshi_raw_cents": 47.0,
-        "kalshi_h2h_pct": 55.6,
+        "kalshi_raw_cents": 45.0,
+        "kalshi_h2h_pct": 51.4,
         "x_posts_7d": 934,
         "x_buzz_pct": 28.0,
         "x_sentiment_votes": 2,
         "x_sentiment_pct": 28.6,
         "x_crowd_pct": 28.3,
-        "kalshi_vol_share_pct": 58.2,
+        "kalshi_vol_share_pct": 58.3,
         "daily_series": [
           10,
           149,
@@ -1266,15 +1266,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 19336976,
-      "vol_24h_contracts": 518363,
+      "total_contracts": 19517784,
+      "vol_24h_contracts": 490640,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
-      "divergence_pp": 27.3,
-      "abs_divergence_pp": 27.3,
+      "divergence_pp": 23.1,
+      "abs_divergence_pp": 23.1,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +27.3 pp on ODYSSEY",
+      "divergence_summary": "Crowd +23.1 pp on ODYSSEY",
       "headline": "Christopher Nolan's The Odyssey leads both Kalshi (52.5c; 61.4% H2H) and Film Twitter buzz (71.9% vs. Dune/YCSE), while Nathan Fielder's You Can See Everything is surging on Nov 24.",
       "story_bullets": [
         "Market and Film Twitter agree on the frontrunner: Nolan's The Odyssey sits around 53% on Kalshi and tops critics' early Oscar ballots.",
@@ -1313,8 +1313,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 44.4,
-      "kalshi_live_h2h_pct_b": 55.6
+      "kalshi_live_h2h_pct_a": 48.6,
+      "kalshi_live_h2h_pct_b": 51.4
     }
   ]
 }
