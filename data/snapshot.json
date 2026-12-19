@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 19, 2026 at 05:31 AM CT",
-  "kalshi_updated_iso": "2026-12-19T05:31:48.250512-06:00",
+  "kalshi_updated_ct": "Dec 19, 2026 at 10:33 AM CT",
+  "kalshi_updated_iso": "2026-12-19T10:33:54.692812-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 495212944,
+  "total_kalshi_contracts": 495228057,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
@@ -1062,8 +1062,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 62776091,
-      "vol_24h_contracts": 140282,
+      "total_contracts": 62785734,
+      "vol_24h_contracts": 128699,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
@@ -1266,8 +1266,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 20264375,
-      "vol_24h_contracts": 98045,
+      "total_contracts": 20269845,
+      "vol_24h_contracts": 85611,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
