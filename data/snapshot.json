@@ -1,18 +1,18 @@
 {
-  "kalshi_updated_ct": "Dec 21, 2026 at 06:05 PM CT",
-  "kalshi_updated_iso": "2026-12-21T18:05:27.177921-06:00",
+  "kalshi_updated_ct": "Dec 22, 2026 at 07:31 AM CT",
+  "kalshi_updated_iso": "2026-12-22T07:31:56.933748-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 497180677,
+  "total_kalshi_contracts": 497335514,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
       "title": "2026 NFL MVP Race",
-      "abs_divergence_pp": 55.0,
-      "divergence_summary": "Crowd +55.0 pp on BURROW",
-      "kalshi_label": "PURDY 98.2%",
+      "abs_divergence_pp": 55.1,
+      "divergence_summary": "Crowd +55.1 pp on BURROW",
+      "kalshi_label": "PURDY 98.3%",
       "crowd_label": "PURDY 43.2%"
     },
     {
@@ -1020,8 +1020,8 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 83.5,
-        "kalshi_h2h_pct": 98.2,
+        "kalshi_raw_cents": 84.5,
+        "kalshi_h2h_pct": 98.3,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
@@ -1043,7 +1043,7 @@
         "label": "Joe Burrow",
         "short": "BURROW",
         "kalshi_raw_cents": 1.5,
-        "kalshi_h2h_pct": 1.8,
+        "kalshi_h2h_pct": 1.7,
         "x_posts_7d": 10881,
         "x_buzz_pct": 57.9,
         "x_sentiment_votes": 5,
@@ -1062,15 +1062,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 64411923,
-      "vol_24h_contracts": 613532,
+      "total_contracts": 64512921,
+      "vol_24h_contracts": 313655,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
-      "divergence_pp": -55.0,
-      "abs_divergence_pp": 55.0,
+      "divergence_pp": -55.1,
+      "abs_divergence_pp": 55.1,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +55.0 pp on BURROW",
+      "divergence_summary": "Crowd +55.1 pp on BURROW",
       "headline": "Purdy just overtook Burrow on Kalshi (39.5c vs 36.5c; 52.0% H2H) after Burrow's MNF loss, yet X volume (57.9% Burrow) and MVP debate threads still lean heavily toward Burrow.",
       "story_bullets": [
         "KalshiSports broke the flip on Nov 24 at 9:31 AM CT (135k+ views): Purdy surged ahead after 49ers hit 9-1 and Cincinnati fell 22-20 to Washington.",
@@ -1109,8 +1109,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 98.2,
-      "kalshi_live_h2h_pct_b": 1.8
+      "kalshi_live_h2h_pct_a": 98.3,
+      "kalshi_live_h2h_pct_b": 1.7
     },
     {
       "id": "KXHEISMAN-27",
@@ -1224,8 +1224,8 @@
       "side_a": {
         "label": "The Odyssey",
         "short": "ODYSSEY",
-        "kalshi_raw_cents": 57.5,
-        "kalshi_h2h_pct": 61.5,
+        "kalshi_raw_cents": 58.5,
+        "kalshi_h2h_pct": 62.6,
         "x_posts_7d": 2396,
         "x_buzz_pct": 72.0,
         "x_sentiment_votes": 5,
@@ -1246,8 +1246,8 @@
       "side_b": {
         "label": "YCSE & Dune 3",
         "short": "FIELD",
-        "kalshi_raw_cents": 36.0,
-        "kalshi_h2h_pct": 38.5,
+        "kalshi_raw_cents": 35.0,
+        "kalshi_h2h_pct": 37.4,
         "x_posts_7d": 934,
         "x_buzz_pct": 28.0,
         "x_sentiment_votes": 2,
@@ -1266,15 +1266,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 20596276,
-      "vol_24h_contracts": 167399,
+      "total_contracts": 20650115,
+      "vol_24h_contracts": 130765,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
-      "divergence_pp": 10.2,
-      "abs_divergence_pp": 10.2,
+      "divergence_pp": 9.1,
+      "abs_divergence_pp": 9.1,
       "regime": "MODERATE SPLIT",
-      "divergence_summary": "Crowd +10.2 pp on ODYSSEY",
+      "divergence_summary": "Crowd +9.1 pp on ODYSSEY",
       "headline": "Christopher Nolan's The Odyssey leads both Kalshi (52.5c; 61.4% H2H) and Film Twitter buzz (71.9% vs. Dune/YCSE), while Nathan Fielder's You Can See Everything is surging on Nov 24.",
       "story_bullets": [
         "Market and Film Twitter agree on the frontrunner: Nolan's The Odyssey sits around 53% on Kalshi and tops critics' early Oscar ballots.",
@@ -1313,8 +1313,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 61.5,
-      "kalshi_live_h2h_pct_b": 38.5
+      "kalshi_live_h2h_pct_a": 62.6,
+      "kalshi_live_h2h_pct_b": 37.4
     }
   ]
 }
