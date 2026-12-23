@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 23, 2026 at 07:09 AM CT",
-  "kalshi_updated_iso": "2026-12-23T07:09:37.489775-06:00",
+  "kalshi_updated_ct": "Dec 23, 2026 at 04:36 PM CT",
+  "kalshi_updated_iso": "2026-12-23T16:36:22.503189-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 497736461,
+  "total_kalshi_contracts": 497948840,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
@@ -1020,14 +1020,14 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 85.0,
+        "kalshi_raw_cents": 84.5,
         "kalshi_h2h_pct": 98.3,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 43.2,
-        "kalshi_vol_share_pct": 51.3,
+        "kalshi_vol_share_pct": 50.9,
         "daily_series": [
           23,
           412,
@@ -1049,7 +1049,7 @@
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 56.8,
-        "kalshi_vol_share_pct": 48.7,
+        "kalshi_vol_share_pct": 49.1,
         "daily_series": [
           48,
           1032,
@@ -1062,8 +1062,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 64798998,
-      "vol_24h_contracts": 287445,
+      "total_contracts": 64908442,
+      "vol_24h_contracts": 305486,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
@@ -1225,13 +1225,13 @@
         "label": "The Odyssey",
         "short": "ODYSSEY",
         "kalshi_raw_cents": 57.5,
-        "kalshi_h2h_pct": 62.8,
+        "kalshi_h2h_pct": 61.5,
         "x_posts_7d": 2396,
         "x_buzz_pct": 72.0,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 71.4,
         "x_crowd_pct": 71.7,
-        "kalshi_vol_share_pct": 41.8,
+        "kalshi_vol_share_pct": 41.6,
         "daily_series": [
           25,
           459,
@@ -1246,14 +1246,14 @@
       "side_b": {
         "label": "YCSE & Dune 3",
         "short": "FIELD",
-        "kalshi_raw_cents": 34.0,
-        "kalshi_h2h_pct": 37.2,
+        "kalshi_raw_cents": 36.0,
+        "kalshi_h2h_pct": 38.5,
         "x_posts_7d": 934,
         "x_buzz_pct": 28.0,
         "x_sentiment_votes": 2,
         "x_sentiment_pct": 28.6,
         "x_crowd_pct": 28.3,
-        "kalshi_vol_share_pct": 58.2,
+        "kalshi_vol_share_pct": 58.4,
         "daily_series": [
           10,
           149,
@@ -1266,15 +1266,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 20764985,
-      "vol_24h_contracts": 115197,
+      "total_contracts": 20867920,
+      "vol_24h_contracts": 139612,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
-      "divergence_pp": 8.9,
-      "abs_divergence_pp": 8.9,
+      "divergence_pp": 10.2,
+      "abs_divergence_pp": 10.2,
       "regime": "MODERATE SPLIT",
-      "divergence_summary": "Crowd +8.9 pp on ODYSSEY",
+      "divergence_summary": "Crowd +10.2 pp on ODYSSEY",
       "headline": "Christopher Nolan's The Odyssey leads both Kalshi (52.5c; 61.4% H2H) and Film Twitter buzz (71.9% vs. Dune/YCSE), while Nathan Fielder's You Can See Everything is surging on Nov 24.",
       "story_bullets": [
         "Market and Film Twitter agree on the frontrunner: Nolan's The Odyssey sits around 53% on Kalshi and tops critics' early Oscar ballots.",
@@ -1313,8 +1313,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 62.8,
-      "kalshi_live_h2h_pct_b": 37.2
+      "kalshi_live_h2h_pct_a": 61.5,
+      "kalshi_live_h2h_pct_b": 38.5
     }
   ]
 }
