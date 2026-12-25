@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 24, 2026 at 04:30 PM CT",
-  "kalshi_updated_iso": "2026-12-24T16:30:32.484349-06:00",
+  "kalshi_updated_ct": "Dec 24, 2026 at 10:45 PM CT",
+  "kalshi_updated_iso": "2026-12-24T22:45:48.999972-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 498162269,
+  "total_kalshi_contracts": 498233214,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
@@ -1027,7 +1027,7 @@
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 43.2,
-        "kalshi_vol_share_pct": 50.9,
+        "kalshi_vol_share_pct": 51.0,
         "daily_series": [
           23,
           412,
@@ -1049,7 +1049,7 @@
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 56.8,
-        "kalshi_vol_share_pct": 49.1,
+        "kalshi_vol_share_pct": 49.0,
         "daily_series": [
           48,
           1032,
@@ -1062,8 +1062,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 64998923,
-      "vol_24h_contracts": 91844,
+      "total_contracts": 65036016,
+      "vol_24h_contracts": 96060,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
@@ -1266,8 +1266,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 20990868,
-      "vol_24h_contracts": 142921,
+      "total_contracts": 21024720,
+      "vol_24h_contracts": 96347,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
