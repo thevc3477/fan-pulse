@@ -1,11 +1,11 @@
 {
-  "kalshi_updated_ct": "Dec 30, 2026 at 11:08 PM CT",
-  "kalshi_updated_iso": "2026-12-30T23:08:15.239945-06:00",
+  "kalshi_updated_ct": "Dec 31, 2026 at 07:56 AM CT",
+  "kalshi_updated_iso": "2026-12-31T07:56:00.642866-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 505678321,
+  "total_kalshi_contracts": 505807840,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
@@ -1020,7 +1020,7 @@
       "side_a": {
         "label": "Brock Purdy",
         "short": "PURDY",
-        "kalshi_raw_cents": 63.0,
+        "kalshi_raw_cents": 64.5,
         "kalshi_h2h_pct": 99.2,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
@@ -1062,8 +1062,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 71197275,
-      "vol_24h_contracts": 991573,
+      "total_contracts": 71265775,
+      "vol_24h_contracts": 952177,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
@@ -1266,8 +1266,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 22308568,
-      "vol_24h_contracts": 511355,
+      "total_contracts": 22369587,
+      "vol_24h_contracts": 459025,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
