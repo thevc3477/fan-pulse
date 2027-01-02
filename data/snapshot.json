@@ -1,18 +1,18 @@
 {
-  "kalshi_updated_ct": "Jan 01, 2027 at 05:16 PM CT",
-  "kalshi_updated_iso": "2027-01-01T17:16:35.390461-06:00",
+  "kalshi_updated_ct": "Jan 01, 2027 at 10:57 PM CT",
+  "kalshi_updated_iso": "2027-01-01T22:57:19.058016-06:00",
   "x_snapshot_ct": "Nov 24, 2026 at 4:57 PM CT",
   "x_window_label": "7-day X window (Nov 17 - Nov 24, 2026)",
   "total_events": 10,
   "total_x_posts_7d": 149946,
-  "total_kalshi_contracts": 507630487,
+  "total_kalshi_contracts": 507793819,
   "top_divergences": [
     {
       "id": "KXNFLMVP-27",
       "title": "2026 NFL MVP Race",
-      "abs_divergence_pp": 50.1,
-      "divergence_summary": "Crowd +50.1 pp on BURROW",
-      "kalshi_label": "PURDY 93.3%",
+      "abs_divergence_pp": 51.5,
+      "divergence_summary": "Crowd +51.5 pp on BURROW",
+      "kalshi_label": "PURDY 94.7%",
       "crowd_label": "PURDY 43.2%"
     },
     {
@@ -1021,13 +1021,13 @@
         "label": "Brock Purdy",
         "short": "PURDY",
         "kalshi_raw_cents": 62.5,
-        "kalshi_h2h_pct": 93.3,
+        "kalshi_h2h_pct": 94.7,
         "x_posts_7d": 7898,
         "x_buzz_pct": 42.1,
         "x_sentiment_votes": 4,
         "x_sentiment_pct": 44.4,
         "x_crowd_pct": 43.2,
-        "kalshi_vol_share_pct": 44.1,
+        "kalshi_vol_share_pct": 43.9,
         "daily_series": [
           23,
           412,
@@ -1042,14 +1042,14 @@
       "side_b": {
         "label": "Joe Burrow",
         "short": "BURROW",
-        "kalshi_raw_cents": 4.5,
-        "kalshi_h2h_pct": 6.7,
+        "kalshi_raw_cents": 3.5,
+        "kalshi_h2h_pct": 5.3,
         "x_posts_7d": 10881,
         "x_buzz_pct": 57.9,
         "x_sentiment_votes": 5,
         "x_sentiment_pct": 55.6,
         "x_crowd_pct": 56.8,
-        "kalshi_vol_share_pct": 55.9,
+        "kalshi_vol_share_pct": 56.1,
         "daily_series": [
           48,
           1032,
@@ -1062,15 +1062,15 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 72828701,
-      "vol_24h_contracts": 1022511,
+      "total_contracts": 72956010,
+      "vol_24h_contracts": 696604,
       "x_total_7d": 18779,
       "sample_posts_n": 12,
       "sample_directional_n": 9,
-      "divergence_pp": -50.1,
-      "abs_divergence_pp": 50.1,
+      "divergence_pp": -51.5,
+      "abs_divergence_pp": 51.5,
       "regime": "HIGH DIVERGENCE",
-      "divergence_summary": "Crowd +50.1 pp on BURROW",
+      "divergence_summary": "Crowd +51.5 pp on BURROW",
       "headline": "Purdy just overtook Burrow on Kalshi (39.5c vs 36.5c; 52.0% H2H) after Burrow's MNF loss, yet X volume (57.9% Burrow) and MVP debate threads still lean heavily toward Burrow.",
       "story_bullets": [
         "KalshiSports broke the flip on Nov 24 at 9:31 AM CT (135k+ views): Purdy surged ahead after 49ers hit 9-1 and Cincinnati fell 22-20 to Washington.",
@@ -1109,8 +1109,8 @@
       ],
       "result": null,
       "kalshi_price_mode": "live",
-      "kalshi_live_h2h_pct_a": 93.3,
-      "kalshi_live_h2h_pct_b": 6.7
+      "kalshi_live_h2h_pct_a": 94.7,
+      "kalshi_live_h2h_pct_b": 5.3
     },
     {
       "id": "KXHEISMAN-27",
@@ -1266,8 +1266,8 @@
         ]
       },
       "is_multi_outcome": true,
-      "total_contracts": 22629308,
-      "vol_24h_contracts": 119572,
+      "total_contracts": 22665331,
+      "vol_24h_contracts": 116679,
       "x_total_7d": 3330,
       "sample_posts_n": 10,
       "sample_directional_n": 7,
